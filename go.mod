@@ -281,3 +281,9 @@ replace github.com/metacubex/utls => ./submodules/utls
 replace github.com/sagernet/sing-quic => ./submodules/sing-quic
 
 // lx:end sing-quic-order
+
+// lx:begin vision-ws (VISION-WS-MOD.md)
+// Vendored sing-vmess: xtls-rprx-vision over WebSocket, no XTLS direct splice.
+replace github.com/sagernet/sing-vmess => ./sing-vmess
+
+// lx:end vision-ws
